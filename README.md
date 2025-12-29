@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
 
-# Run and deploy your AI Studio app
+# HU Stats Guru
 
-This contains everything you need to run your app locally.
+A high-performance analytics engine for university data (Students, Faculty, and Staff).
 
-View your app in AI Studio: https://ai.studio/apps/drive/1FvSd7IDtfASCRmBQi0pF-mdjy2fNlArc
+## How to Run Locally
 
-## Run Locally
+1. **Clone the repository**:
+   ```bash
+   git clone <your-repo-url>
+   cd <repo-folder>
+   ```
 
-**Prerequisites:**  Node.js
+2. **Install Dependencies**:
+   ```bash
+   npm install
+   ```
 
+3. **Start Development Server**:
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Deployment to GitHub Pages
+
+Since this is a Vite project, you can deploy it using GitHub Actions:
+
+1. Go to your GitHub Repository **Settings**.
+2. Click on **Pages**.
+3. Under **Build and deployment** > **Source**, select **GitHub Actions**.
+4. Create a new file in your repo: `.github/workflows/deploy.yml` and follow the [Vite Deployment Guide](https://vitejs.dev/guide/static-deploy.html#github-pages).
+
+## Features
+- **Exhaustive Data**: Guarantees data for every combination (e.g., Computer Science 2023).
+- **Multi-Role Support**: Switch between Student, Faculty, and Staff analytics.
+- **Deep Filtering**: Filter by GPA, Batch, Rank, Publications, Shift, and more.
