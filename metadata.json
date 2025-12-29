@@ -1,0 +1,5 @@
+{
+  "name": "HU Stats Guru",
+  "description": "A high-performance student analytics and filtering system inspired by professional sports statistical engines, allowing deep querying of university academic data.",
+  "requestFramePermissions": []
+}
